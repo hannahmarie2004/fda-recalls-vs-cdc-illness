@@ -2,6 +2,8 @@
 
 Phase 3 was the graded draft of the final report. We ran regressions on both preregistered hypotheses and wrote up significance tests, conclusions, limitations and citations. Course staff and peer reviewers gave feedback on it.
 
+[`phase3.ipynb`](phase3.ipynb) is the fully executed draft we submitted.
+
 ## Feedback we addressed in Phase 4
 
 - Stated the null hypothesis for each preregistered test
